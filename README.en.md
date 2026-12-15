@@ -194,9 +194,10 @@ More examples in [examples/prompts.md](examples/prompts.md).
 
 10k+ GitHub stars, 10k+ Dribbble followers. I use AI to make fun things and explore AI + freedom.
 
-- Website: [ianneo.xyz](https://www.ianneo.xyz)
+- Website: [ianneo.xyz](https://ianneo.xyz)
 - X/Twitter: [@ianneo_ai](https://x.com/ianneo_ai)
 - GitHub: [helloianneo](https://github.com/helloianneo)
+- Design Engineer Notes course: [denotes.dev](https://denotes.dev)
 - Indie Builders community: [ianneo.xyz/ib](https://ianneo.xyz/ib)
 
 To chat or collaborate, add me on WeChat and say what you're reaching out about:
